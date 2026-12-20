@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4CAF50">
+  <title>Dziennik Podróży PWA</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="launch-banner" hidden></div>
+    <header>
+        <div class="header-top">
+    <h1>Dziennik Podróży</h1>
+    <button id="btn-instaluj" type="button" hidden>Zainstaluj</button>
+  </div>
+        <div id="network-status" class="online">Online (Sieć dostępna)</div>
+        <!-- Link do strony zakończonych podróży -->
+        <a href="completed.html" class="nav-link">Odbyte podróże ✈️</a>
+        <button id="btn-powiadomienia" type="button" class="btn-push">🔔 Włącz powiadomienia</button>
+<p id="push-status" class="push-status" hidden></p>
+    </header>
+
+    <div class="container">
+        <h2>Zaplanuj wyjazd</h2>
+        
+        <input type="text" id="trip-name" placeholder="Cel (np. Praga, Ołomuniec)">
+        <textarea id="trip-notes" placeholder="Notatki (np. budżet, co zabrać)"></textarea>
+        <button id="add-trip">Dodaj wpis</button>
+
+        <div id="entries-list"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

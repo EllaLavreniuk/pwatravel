@@ -1,0 +1,4 @@
+vapid_private.pem
+subskrypcje.json
+__pycache__/
+*.pyc
